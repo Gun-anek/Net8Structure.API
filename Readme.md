@@ -1,0 +1,1 @@
+scaffold-dbcontext -provider Microsoft.EntityFrameworkCore.SqlServer -connection "Data Source=localhost;Initial Catalog=WorkshopAPI;User=ctrm_accnt;Password=P@ssw0rd;TrustServerCertificate=true;"  -OutputDir Models

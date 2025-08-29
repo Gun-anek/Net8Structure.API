@@ -1,0 +1,6 @@
+@Net8Structure.API_HostAddress = http://localhost:5167
+
+GET {{Net8Structure.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
